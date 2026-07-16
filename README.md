@@ -19,6 +19,9 @@ The reviews are programmatically mapped onto a localized six-aspect healthcare t
 5. **Communication and Information** (Linked to NABH PRE Chapter)
 6. **Treatment Outcome** (Linked to NABH COP Chapter)
 
+📜 Data Availability & Terms of Use
+This dataset is openly archived under the MIT License solely for replication, validation, and nonprofit academic research purposes. All Personally Identifiable Information (PII), diagnostic registration indices, and localized metadata have been scrubbed to enforce absolute subject anonymity.
+
 ## 📁 Repository Structure
 ```text
 ├── LICENSE
@@ -27,6 +30,3 @@ The reviews are programmatically mapped onto a localized six-aspect healthcare t
 └── data/
     ├── bhubaneswar_healthcare_reviews_balanced.csv
     └── taxonomy_regex_keyword_mappings.json
-
-## 📜 Data Availability & Terms of Use
-This dataset is openly archived under the MIT License solely for replication, validation, and nonprofit academic research purposes. All Personally Identifiable Information (PII), diagnostic registration indices, and localized metadata have been scrubbed to enforce absolute subject anonymity.

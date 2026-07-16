@@ -25,8 +25,8 @@ The reviews are programmatically mapped onto a localized six-aspect healthcare t
 └── Final_Hospitals_Reviewes_Dataset (1).xlsx
 ```
 
-📜 Data Availability & Terms of Use
+📜 Data Availability & Terms of Use: 
 This dataset is openly archived under the MIT License solely for replication, validation, and nonprofit academic research purposes. All Personally Identifiable Information (PII), diagnostic registration indices, and localized metadata have been scrubbed to enforce absolute subject anonymity.
 
-ℹ️ Document and Metadata Attribution
+ℹ️ Document and Metadata Attribution: 
 This work is currently associated with an under-review academic manuscript exploring multi-family hybrid neural networks and post-hoc self-attention architectures. For inquiries regarding citation keys, metadata attributes, or programmatic collaborations prior to formal publication, please contact the repository administrator directly via GitHub Issues.

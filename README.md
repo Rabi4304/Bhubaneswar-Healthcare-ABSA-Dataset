@@ -1,8 +1,6 @@
 # Bhubaneswar Healthcare ABSA Dataset
 
-This repository hosts the hyper-localized, anonymized text corpus containing **30,774 independent patient reviews** systematically collected across **76 multi-tier hospital facilities** in the Bhubaneswar municipal region. This dataset accompanies the manuscript: 
-
-> **Deconstructing the Clinical Black-Box: A Triple-Layered Explainable Multi-Family Hybrid and Transformer Architecture for Post-Hoc Aspect-Level Patient Sentiment Intelligence in Bhubaneswar Healthcare Systems**
+This repository hosts the hyper-localized, anonymized text corpus containing independent patient reviews systematically collected across multi-tier hospital facilities in the Bhubaneswar municipal region. This dataset accompanies the under-review research paper tracking transparent, fine-grained patient sentiment processing.
 
 ## 📊 Dataset Specifications
 * **Total Records:** 30,774 reviews
@@ -19,14 +17,16 @@ The reviews are programmatically mapped onto a localized six-aspect healthcare t
 5. **Communication and Information** (Linked to NABH PRE Chapter)
 6. **Treatment Outcome** (Linked to NABH COP Chapter)
 
-📜 Data Availability & Terms of Use
-This dataset is openly archived under the MIT License solely for replication, validation, and nonprofit academic research purposes. All Personally Identifiable Information (PII), diagnostic registration indices, and localized metadata have been scrubbed to enforce absolute subject anonymity.
-
 ## 📁 Repository Structure
 ```text
 ├── LICENSE
 ├── README.md
 ├── .gitignore
-└── data/
-    ├── bhubaneswar_healthcare_reviews_balanced.csv
-    └── taxonomy_regex_keyword_mappings.json
+└── Final_Hospitals_Reviewes_Dataset (1).xlsx
+```
+
+📜 Data Availability & Terms of Use
+This dataset is openly archived under the MIT License solely for replication, validation, and nonprofit academic research purposes. All Personally Identifiable Information (PII), diagnostic registration indices, and localized metadata have been scrubbed to enforce absolute subject anonymity.
+
+ℹ️ Document and Metadata Attribution
+This work is currently associated with an under-review academic manuscript exploring multi-family hybrid neural networks and post-hoc self-attention architectures. For inquiries regarding citation keys, metadata attributes, or programmatic collaborations prior to formal publication, please contact the repository administrator directly via GitHub Issues.
